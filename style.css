@@ -1,0 +1,53 @@
+body{
+    display: flex;
+    height: 100vh;
+    margin:0px
+}
+
+h2 {
+    color: white;
+    margin-top : 10px;
+    font:bold;
+}
+
+form{
+    background-color: #323c58;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+    width: 30%;
+}
+
+div{
+    background-color: #151a24;
+    width: 70%;
+    height: 100%;
+}
+
+input {
+    background-color: #232a3d;
+    color: white;
+    border: none;
+    width: 85%;
+    margin-bottom: 10%;
+    padding: 4%;
+    text-align: right;
+    font-size: large;
+    border-radius: 10px;
+}
+
+button{
+    background-color: #21ac6b;
+    color: white;
+    border: 10px solid #323c58;
+    width: 100%;
+    height: 10%;
+    border-radius: 20px;
+    font: bold 20px Arial, sans-serif;
+}
+
+label{
+    color: white;
+    margin: 1%;
+}
