@@ -21,6 +21,11 @@ $sendMeteo = $db->query("INSERT INTO meteo VALUES('', '$meteo', '$temp', NOW())"
 //$sendMeteo->execute([$meteo, $temp]);
 //$sendMeteo.exec();
 var_dump($sendMeteo);
+/*
+$getMeteo = $db->query("SELECT * FROM meteo");
+
+var_dump($getMeteo);*/
+
 //$response = $db->query('SELECT * FROM ville');
 //var_dump($_POST);
 
@@ -31,10 +36,11 @@ var_dump($sendMeteo);
 
 //echo json_encode($response);
 //$stmt = $db->prepare("INSERT INTO meteo(meteoactuel, ville) VALUES(:meteo, :ville)");
-/*$responseCity = $db->prepare('SELECT * FROM ville');
-$responseCity->execute();
-$array = [];
-while($row = $responseCity->fetch(PDO::FETCH_ASSOC)){
-    $array[] = $row;
-}
-echo ($array);*/
+echo "<br/>";
+echo "L'ensemble des meteos misent :";
+echo "<br/>";
+$responseMeteo = $db->query('SELECT * FROM meteo');
+
+$result = $responseMeteo->fetchAll(\PDO::FETCH_ASSOC);
+print_r($result);
+
